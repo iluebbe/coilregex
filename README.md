@@ -14,7 +14,7 @@ time.find(b"at 07:30, 12")   // Some((3, 8))
 | Function | Promises |
 |---|---|
 | `Regex::new(pattern)` | Takes exactly the patterns of the grammar below, and gives `None` for all others |
-| `regex.matches(text)` | Says whether the expression stands for the whole text |
+| `regex.matches(text)` | Says whether the expression stands for the whole text. Rust's `is_match` looks for a match anywhere, as `find` does here |
 | `regex.find(text)` | Gives where the first match starts, and the last place where a match from there ends. It gives `None` only if no part of the text matches |
 
 [`Meaning.antt`](coilregex/specs/Meaning.antt) says which texts an expression stands for and what a search gives, and [`Syntax.antt`](coilregex/specs/Syntax.antt) how patterns are written. Neither mentions how the code works.
